@@ -4,7 +4,7 @@
 
 [Clojure quickstart](../../languages/clojure.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/clojure.xml)
 
-> Updated automatically on **2026-12-19 21:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-20 21:19 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -25,8 +25,8 @@
 | [selectors return new object every time causing unnecessary re-renderings](https://github.com/metabase/metabase/issues/52312) 💬 4 | [metabase/metabase](https://github.com/metabase/metabase) | 51k | 🟢 beginner | 2026-11-04 | ✍️ CLA · [📘 guide](https://github.com/metabase/metabase/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Show when a subscription or alert was skipped because it was empty](https://github.com/metabase/metabase/issues/80736) 💬 4 | [metabase/metabase](https://github.com/metabase/metabase) | 51k | 🟢 beginner | 2026-10-23 | ✍️ CLA · [📘 guide](https://github.com/metabase/metabase/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Improve the Open Decklists' deckview.](https://github.com/mtgred/netrunner/issues/7890) 💬 1 | [mtgred/netrunner](https://github.com/mtgred/netrunner) | 992 | 🟢 beginner | 2026-10-19 | ⚠️ AI restricted · [📘 guide](https://github.com/mtgred/netrunner/blob/HEAD/CONTRIBUTING.md) |
-| [Queries doesnt respect styled CSS tags](https://github.com/logseq/logseq/issues/6060) 💬 2 | [logseq/logseq](https://github.com/logseq/logseq) | 45.9k | 🟢 beginner | 2026-09-06 | ✍️ CLA · [📘 guide](https://github.com/logseq/logseq/blob/HEAD/CONTRIBUTING.md) |
+| [Queries doesnt respect styled CSS tags](https://github.com/logseq/logseq/issues/6060) 💬 2 | [logseq/logseq](https://github.com/logseq/logseq) | 46k | 🟢 beginner | 2026-09-06 | ✍️ CLA · [📘 guide](https://github.com/logseq/logseq/blob/HEAD/CONTRIBUTING.md) |
 | [Add "Replace full qualified ns with alias" feature](https://github.com/clojure-lsp/clojure-lsp/issues/1810) 💬 2 | [clojure-lsp/clojure-lsp](https://github.com/clojure-lsp/clojure-lsp) | 1.3k | 🟢 beginner | 2026-08-03 |  |
-| [Block embed doesn't contain block references info (number of instances)](https://github.com/logseq/logseq/issues/8489) 💬 3 | [logseq/logseq](https://github.com/logseq/logseq) | 45.9k | 🟢 beginner | 2026-08-01 | ✍️ CLA · [📘 guide](https://github.com/logseq/logseq/blob/HEAD/CONTRIBUTING.md) |
+| [Block embed doesn't contain block references info (number of instances)](https://github.com/logseq/logseq/issues/8489) 💬 3 | [logseq/logseq](https://github.com/logseq/logseq) | 46k | 🟢 beginner | 2026-08-01 | ✍️ CLA · [📘 guide](https://github.com/logseq/logseq/blob/HEAD/CONTRIBUTING.md) |
 | [Migrate 'locale' and 'is_qbnewb' columns in 'core_user' table to User-local settings](https://github.com/metabase/metabase/issues/20604) 💬 4 | [metabase/metabase](https://github.com/metabase/metabase) | 51k | 🟢 beginner | 2026-07-27 | ✍️ CLA · [📘 guide](https://github.com/metabase/metabase/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Default settings](https://github.com/mtgred/netrunner/issues/7403) 💬 2 | [mtgred/netrunner](https://github.com/mtgred/netrunner) | 992 | 🟢 beginner | 2026-07-17 | ⚠️ AI restricted · [📘 guide](https://github.com/mtgred/netrunner/blob/HEAD/CONTRIBUTING.md) |

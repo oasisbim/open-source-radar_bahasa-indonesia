@@ -27,11 +27,11 @@ New here? Start with the [beginner hub](https://tanbirramim.github.io/open-sourc
 ## Right now on the radar
 
 <!-- RADAR:STATS:START -->
-**2,996** open issues · **1,038** labeled for beginners · **1,070** active projects · updated 2026-12-19 21:03 UTC
+**3,029** open issues · **1,039** labeled for beginners · **1,074** active projects · updated 2026-12-20 21:19 UTC
 
-**Languages:** [C++](issues/by-language/cpp.md) (298) · [TypeScript](issues/by-language/typescript.md) (260) · [Go](issues/by-language/go.md) (260) · [Java](issues/by-language/java.md) (234) · [Rust](issues/by-language/rust.md) (228) · [Python](issues/by-language/python.md) (224) · [C#](issues/by-language/csharp.md) (208) · [Kotlin](issues/by-language/kotlin.md) (189) · [JavaScript](issues/by-language/javascript.md) (162) · [C](issues/by-language/c.md) (162) · [PHP](issues/by-language/php.md) (116) · [Swift](issues/by-language/swift.md) (97) · [all languages](issues/README.md#by-language)
+**Languages:** [C++](issues/by-language/cpp.md) (297) · [TypeScript](issues/by-language/typescript.md) (281) · [Go](issues/by-language/go.md) (255) · [Rust](issues/by-language/rust.md) (252) · [Java](issues/by-language/java.md) (235) · [Python](issues/by-language/python.md) (222) · [C#](issues/by-language/csharp.md) (211) · [Kotlin](issues/by-language/kotlin.md) (189) · [C](issues/by-language/c.md) (167) · [JavaScript](issues/by-language/javascript.md) (165) · [PHP](issues/by-language/php.md) (106) · [Swift](issues/by-language/swift.md) (99) · [all languages](issues/README.md#by-language)
 
-**Topics:** [Mobile and desktop apps](issues/by-topic/mobile.md) (540) · [Cloud, DevOps and infrastructure](issues/by-topic/cloud-devops.md) (450) · [AI and machine learning](issues/by-topic/ai-ml.md) (357) · [Developer tools](issues/by-topic/devtools.md) (321) · [Data and databases](issues/by-topic/data.md) (259) · [Security and privacy](issues/by-topic/security.md) (237) · [Web development](issues/by-topic/web.md) (217) · [Systems and embedded](issues/by-topic/systems.md) (185) · [Games and graphics](issues/by-topic/games-graphics.md) (165) · [Science and research](issues/by-topic/science.md) (78) · [Documentation and education](issues/by-topic/docs-education.md) (63) · [Finance and Web3](issues/by-topic/finance-web3.md) (41) · [Robotics](issues/by-topic/robotics.md) (10) · [Accessibility](issues/by-topic/accessibility.md) (8)
+**Topics:** [Mobile and desktop apps](issues/by-topic/mobile.md) (548) · [Cloud, DevOps and infrastructure](issues/by-topic/cloud-devops.md) (434) · [AI and machine learning](issues/by-topic/ai-ml.md) (352) · [Developer tools](issues/by-topic/devtools.md) (336) · [Data and databases](issues/by-topic/data.md) (254) · [Security and privacy](issues/by-topic/security.md) (236) · [Web development](issues/by-topic/web.md) (220) · [Systems and embedded](issues/by-topic/systems.md) (183) · [Games and graphics](issues/by-topic/games-graphics.md) (174) · [Science and research](issues/by-topic/science.md) (78) · [Documentation and education](issues/by-topic/docs-education.md) (60) · [Finance and Web3](issues/by-topic/finance-web3.md) (51) · [Robotics](issues/by-topic/robotics.md) (10) · [Accessibility](issues/by-topic/accessibility.md) (9)
 <!-- RADAR:STATS:END -->
 
 ## Using the website
@@ -350,6 +350,9 @@ Maintainers are people with limited time. When you use this list:
 - [@shankarpranith](https://github.com/shankarpranith): tests for the Radar star count edge cases ([#970](https://github.com/TanbirRamim/open-source-radar/pull/970))
 - [@ConsistDust3838](https://github.com/ConsistDust3838): the storage module for the issue tracker ([#971](https://github.com/TanbirRamim/open-source-radar/pull/971))
 - [@oasisbim](https://github.com/oasisbim): the Indonesian guide and README ([#976](https://github.com/TanbirRamim/open-source-radar/pull/976))
+- [@ShashwatSingh321](https://github.com/ShashwatSingh321): asset cache-busting for the scheduled refresh deploy ([#978](https://github.com/TanbirRamim/open-source-radar/pull/978))
+- [@rajshekharbind](https://github.com/rajshekharbind): the Serbian translation of chapter 6 of the guide ([#979](https://github.com/TanbirRamim/open-source-radar/pull/979)); the Hebrew translation of chapter 5 ([#980](https://github.com/TanbirRamim/open-source-radar/pull/980))
+- [@akshayjais2007-ops](https://github.com/akshayjais2007-ops): the Track this button on issue cards ([#981](https://github.com/TanbirRamim/open-source-radar/pull/981))
 
 If you found your first issue here, starring the repository helps other newcomers find it too.
 
